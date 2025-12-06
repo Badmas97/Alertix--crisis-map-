@@ -1,0 +1,65 @@
+{
+  "name": "alertrix-flask",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Community-driven crisis reporting platform with Flask, AI classification, and real-time mapping",
+  "keywords": [
+    "crisis",
+    "reporting",
+    "emergency",
+    "real-time",
+    "mapping",
+    "community",
+    "verification",
+    "flask",
+    "ai",
+    "nlp"
+  ],
+  "homepage": "https://github.com/your-username/alertrix#readme",
+  "bugs": {
+    "url": "https://github.com/your-username/alertrix/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/alertrix.git"
+  },
+  "license": "MIT",
+  "author": "Alertrix Contributors",
+  "scripts": {
+    "build": "pip install -r requirements.txt",
+    "db:init": "python scripts/init-db.py",
+    "db:seed": "python scripts/seed-data.py",
+    "dev": "flask run",
+    "format": "black .",
+    "lint": "flake8 .",
+    "start": "gunicorn --worker-class eventlet -w 1 --bind 0.0.0.0:5000 app:app",
+    "test": "pytest"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "latest",
+    "@vercel/analytics": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "leaflet": "latest",
+    "lucide-react": "^0.454.0",
+    "next": "16.0.4",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "socket.io-client": "latest",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "tw-animate-css": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "postcss": "^8.5",
+    "tailwindcss": "4.1.17",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "python": ">=3.11"
+  }
+}
